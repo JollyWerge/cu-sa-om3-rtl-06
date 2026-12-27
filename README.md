@@ -16,3 +16,4 @@
 - [Постановка задачи](docs/task.md)
 - [Сценарии приемки](docs/acceptance.md)
 - Исходники схем Mermaid: [контекст](docs/diagrams/context.mmd) и [подбор предложения](docs/diagrams/sequence.mmd)
+- [Отчёт о приёмке ОМ4](docs/acceptance-review.md)
